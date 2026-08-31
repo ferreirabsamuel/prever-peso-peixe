@@ -22,7 +22,7 @@ Utilizando o dataset - Fish Market, disponível na plataforma Kaggle, pude const
 
 Primeiramente, no modelo de árvore de decisão, é realizado o carregamento dos dados com **Pandas** e a importação das bibliotecas necessárias. Após isso, é necessário definir a seleção de características (features) e o alvo (peso). Com isso em mãos (ou codado), é feita a divisão dos dados de treino e validação (`val_X`, `val_y`, `train_X` e `train_y`) com o propósito de treinar o modelo para reconhecer padrões e relações entre as características do peixe e seu peso.
 
-Logo após isso, é realizado o ajuste na quantidade de folhas, evitando **overfitting** e **underfitting**. É realizado o cálculo referente ao erro médio absoluto (**MAE**), sua aplicação é indispensável, pois tem o dever de calcular o erro das previsões em relação aos valores reais e auxilia na escolha da melhor quantidade de folhas para uma árvore de decisão.
+Logo após isso, é realizado o cálculo referente ao erro médio absoluto (**MAE**), sua aplicação é indispensável, pois tem o dever de calcular o erro das previsões em relação aos valores reais e auxilia na escolha da melhor quantidade de folhas para uma árvore de decisão. E então, Partimos para o ajuste na quantidade de folhas, evitando **overfitting** e **underfitting**.
 
 Como é possível visualizar no código, há uma verificação automática que elimina a necessidade de examinar manualmente a melhor quantidade de folhas que uma árvore deve ter. Por fim, o terminal anuncia algumas estatísticas referentes ao dataset que está sendo utilizado e as características do erro médio absoluto. Logo após, ele retorna uma sequência de perguntas a fim de adivinhar/prever o peso do seu peixe com base nas características dele.
 
