@@ -10,7 +10,7 @@ Previsão do peso de peixes com Machine Learning (Árvore de Decisão e Floresta
 
 ## Sobre o projeto: ##
 
-Utilizando o dataset - Fish Market, disponível na plataforma Kaggle, pude construir na prática modelos que preveem o peso de um peixe de acordo com suas características: comprimento vertical, comprimento diagonal, commprimento cruzado, altura e largura do peixe. Os Modelos preditivos selecionados foram: 
+Utilizando o dataset - Fish Market, disponível na plataforma Kaggle, pude construir na prática modelos que preveem o peso de um peixe de acordo com suas características: comprimento vertical, comprimento diagonal, comprimento cruzado, altura e largura do peixe. Os Modelos preditivos selecionados foram: 
 
 - Árvore da Decisão;
 - Floresta Aleatória.
