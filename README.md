@@ -39,8 +39,7 @@ Portanto, o modelo de florestas aleatórias segue um comportamento diferente. Ne
 ## Estrutura do Repositório
 
 ```text
-├── DerivacaoNumerica.py       # Script com as 3 variações de Diferenças (Progressiva, Regressiva, Central)
-├── FuncaoSimpson.py           # Script com a Regra de Simpson 1/3 Composta (n = 30)
-├── README.md     
-└── RegraTrapezio.py           # Script com a Regra dos Trapézios Composta (n = 30)
+├── PreverAD.py
+├── PreverFA.py   
+└── README.md
 
